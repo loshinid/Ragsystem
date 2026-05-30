@@ -1,0 +1,60 @@
+# Sensitive and unnecessary files to ignore
+# Environment variables
+.env
+.env.*
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.dist-info/
+*.egg
+*.whl
+venv/
+.venv/
+ENV/
+env/
+ENVIRONMENT/
+# Node.js
+node_modules/
+# Build artifacts
+build/
+dist/
+out/
+# Next.js / Vite output
+.next/
+.nuxt/
+output/
+# Logs
+*.log
+logs/
+# OS generated files
+.DS_Store
+Thumbs.db
+# IDE/editor directories
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+# Temporary files
+*.tmp
+*.bak
+*.swp
+# Cache directories
+.cache/
+.cache/**
+# Coverage reports
+coverage/
+.coverage
+coverage.xml
+*.cover
+# Test artifacts
+.pytest_cache/
+htmlcov/
+# Others
+*.class
+*.jar
+*.war
+*.iml
